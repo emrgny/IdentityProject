@@ -1,0 +1,6 @@
+@IdentityProject.IdentityAPI_HostAddress = http://localhost:5123
+
+GET {{IdentityProject.IdentityAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
